@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nitish | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Marble background with flowing gold veins -->
+  <!-- Marble background (texture and sheen only) -->
+<div class="marble marble-tex" aria-hidden="true"></div>
+
+<!-- Fixed gold veins: sits above the marble and stays in place -->
+<svg class="veins-layer" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8f6b26" />
+      <stop offset=".35" stop-color="#eed78f" />
+      <stop offset=".6" stop-color="#b8913f" />
+      <stop offset=".85" stop-color="#f7e7b0" />
+      <stop offset="1" stop-color="#9a7424" />
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#goldGrad)" opacity="0.9" d="M-40 720 C 90 680 190 800 350 770 S 520 880 430 940 L -40 940 Z" />
+  <path fill="url(#goldGrad)" opacity="0.9" d="M1460 -20 C 1520 60 1640 40 1660 130 L 1660 -20 Z" />
+
+  <path fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round" opacity="0.9" d="M-20 120 C 220 60 380 260 620 210 S 980 80 1240 240 S 1480 420 1640 360" />
+  <path fill="none" stroke="url(#goldGrad)" stroke-width="2.6" stroke-linecap="round" opacity="0.85" d="M-20 560 C 180 480 320 640 540 600 S 860 470 1080 620 S 1380 760 1640 680" />
+  <path fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round" opacity="0.8" d="M300 -20 C 360 180 280 340 420 480 S 520 760 470 920" />
+  <path fill="none" stroke="url(#goldGrad)" stroke-width="2.4" stroke-linecap="round" opacity="0.8" d="M1180 -20 C 1220 160 1120 300 1260 460 S 1300 700 1240 920" />
+  <path fill="none" stroke="url(#goldGrad)" stroke-width="2.2" stroke-linecap="round" opacity="0.75" d="M1420 -20 C 1380 120 1520 260 1480 420 S 1560 640 1600 920" />
+
+  <path fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-linecap="round" opacity="0.55" d="M80 -20 C 140 220 60 380 200 560 S 260 800 180 920" />
+  <path fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-linecap="round" opacity="0.55" d="M760 -20 C 820 140 720 300 860 470 S 900 700 820 920" />
+  <path fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-linecap="round" opacity="0.55" d="M1000 920 C 1060 760 960 640 1100 500 S 1160 240 1120 -20" />
+</svg>
+
+  <!-- Intro background -->
+  <div class="intro marble-tex" id="intro">
+    <div class="cta" id="cta"></div>
+  </div>
+
+  <!-- Intro brand: flies to the header logo at the end -->
+  <div class="intro-brand" id="introBrand">
+    <span class="bracket">&lt;</span>
+    <span class="name">NITISH</span>
+    <span class="bracket">&gt;</span>
+  </div>
+
+  <div class="site" id="site">
+
+    <!-- Fixed header -->
+    <header class="header">
+      <div class="logo" id="logo">
+        <span class="bracket">&lt;/</span>
+        <span class="name">NITISH</span>
+        <span class="bracket">&gt;</span>
+      </div>
+
+      <nav class="nav reveal" id="nav" style="--d: .3s">
+        <span class="nav-indicator" id="navIndicator"></span>
+        <a href="#home" data-target="home" class="active">Home</a>
+        <a href="#about" data-target="about">About Me</a>
+        <a href="#skills" data-target="skills">Skills</a>
+        <a href="#experience" data-target="experience">Experience</a>
+        <a href="#projects" data-target="projects">Projects</a>
+      </nav>
+
+      <div class="social reveal" style="--d: .4s">
+        <a href="https://github.com/Nitish080706" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="linkedin.com/in/nitish-m-2b75a1316" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://x.com/Nitish_devlop" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.instagram.com/_._nitish_._8" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </header>
+
+    <div class="scroll-track" id="track">
+      <div class="stage" id="stage">
+
+        <section class="panel home-panel" id="home">
+          <h1 class="reveal" style="--d: .5s">Explore my<br />portfolio</h1>
+
+          <!-- Replace the text with <img src="your-photo.jpg" alt="Nitish"> later -->
+          <img class="photo reveal" style="--d: .7s" src="assets/nitish-portfolio.jpg" alt="Nitish">
+
+          <p class="caption reveal" style="--d: .9s">
+            I am passionate about Artificial Intelligence and Machine Learning
+          </p>
+        </section>
+
+        <section class="panel about-panel" id="about">
+          <div class="card" id="card">
+
+            <h2 class="card-title">About Me</h2>
+
+            <div class="card-content">
+              <p class="about-label">About Me</p>
+
+              <div class="about-text">
+                <p>
+                  I'm a B.Tech student in Artificial Intelligence &amp; Data Science with a strong interest in building things with AI and Data Science.
+                  I enjoy exploring new technologies, experimenting with ideas, and turning them into real-world projects.
+                  I've worked on Machine Learning, Generative AI, LLMs, RAG, and AI agents as well as Data Analysis and Data Processing and I'm always looking to learn
+                  something new, improve my skills, and build solutions that actually make a difference.
+                </p>
+                <p>
+                  Always curious about what's next in AI and how I can use it to build something meaningful.
+                </p>
+              </div>
+
+              <div class="about-quote">
+                Jack of all trades masters none but better than master of one
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <section class="panel skills-panel" id="skills">
+          <h2 class="skills-heading">Skills</h2>
+          <p class="skills-hint">Hover or tap a card to see its skills</p>
+
+          <div class="skill-stack">
+  <div class="skill-card" style="--i: 0">
+    <div class="skill-title">Programming Languages</div>
+    <div class="skill-body"><div class="skill-inner">
+      <div class="skill-chips"><span>Python</span><span>Java</span><span>SQL</span></div>
+    </div></div>
+  </div>
+  <div class="skill-card" style="--i: 1">
+    <div class="skill-title">Tools &amp; Frameworks</div>
+    <div class="skill-body"><div class="skill-inner">
+      <div class="skill-chips"><span>Git &amp; GitHub</span><span>Docker</span></div>
+    </div></div>
+  </div>
+  <div class="skill-card" style="--i: 2">
+    <div class="skill-title">AI / ML</div>
+    <div class="skill-body"><div class="skill-inner">
+      <div class="skill-chips"><span>Machine Learning</span><span>Deep Learning</span><span>RAG</span><span>LLM</span></div>
+    </div></div>
+  </div>
+  <div class="skill-card" style="--i: 3">
+    <div class="skill-title">Database / Backend</div>
+    <div class="skill-body"><div class="skill-inner">
+      <div class="skill-chips"><span>MySQL</span><span>PostgreSQL</span></div>
+    </div></div>
+  </div>
+</div>
+        </section>
+
+        <section class="panel experience-panel" id="experience">
+          <div class="exp-card">
+            <h2 class="exp-title">Experience</h2>
+          </div>
+
+          <div class="exp-item" style="--dir: -1">
+            <div class="exp-role">AI Developer</div>
+            <div class="exp-org">Generative AI &amp; Intelligent Applications</div>
+            <p class="exp-desc">
+              Built AI-powered applications using LLMs, RAG pipelines, and multi-agent systems. Developed healthcare AI solutions, intelligent chatbots, document analysis systems, and automated workflows.
+            </p>
+            <div class="exp-tags">
+              <span>LLMs</span><span>RAG</span><span>LangChain</span><span>LangGraph</span><span>FastAPI</span>
+            </div>
+          </div>
+
+          <div class="exp-item" style="--dir: 1">
+            <div class="exp-role">Data Scientist</div>
+            <div class="exp-org">Machine Learning &amp; Predictive Analytics</div>
+            <p class="exp-desc">
+              Worked on data-driven solutions involving data preprocessing, exploratory data analysis, feature engineering, and predictive modeling. Developed machine learning models for classification, regression, and real-world prediction problems.
+            </p>
+            <div class="exp-tags">
+              <span>Python</span><span>Machine Learning</span><span>EDA</span><span>Data Analysis</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Projects: rises from below, then splits into four columns.
+             Click a column to slide it left and open its details. -->
+        <section class="panel projects-panel" id="projects">
+          <div class="proj-wrap">
+
+            <div class="proj-card" aria-hidden="true">
+              <h2>Projects</h2>
+            </div>
+
+            <div class="proj-grid" id="projGrid">
+
+              <div class="proj-col" role="button" tabindex="0" data-project="0" style="--i: 0">
+                <!-- Replace this div with <img class="proj-media" src="project-1.jpg" alt=""> when you have the photo -->
+                <img class="proj-media" src="assets\project-1-2.jpg" alt="Project One"></img>
+                <span class="proj-num">1</span>
+                <span class="proj-label"><strong>Project One</strong><small>Overwatcher</small></span>
+                <span class="proj-arrow">&#8599;</span>
+              </div>
+
+              <div class="proj-col" role="button" tabindex="0" data-project="1" style="--i: 1">
+                <img class="proj-media" src="assets\project-2.jpg" alt="Project Two"></img>
+                <span class="proj-num">2</span>
+                <span class="proj-label"><strong>Project Two</strong><small>PredictiveIQ</small></span>
+                <span class="proj-arrow">&#8599;</span>
+              </div>
+
+              <div class="proj-col" role="button" tabindex="0" data-project="2" style="--i: 2">
+                <img class="proj-media" src="assets\project-3.jpg" alt="Project Three"></img>
+                <span class="proj-num">3</span>
+                <span class="proj-label"><strong>Project Three</strong><small>CineAI</small></span>
+                <span class="proj-arrow">&#8599;</span>
+              </div>
+
+              <div class="proj-col" role="button" tabindex="0" data-project="3" style="--i: 3">
+                <img class="proj-media" src="assets\project-4.jpg" alt="Project Four"></img>
+                <span class="proj-num">4</span>
+                <span class="proj-label"><strong>Project Four</strong><small>Emage
+</small></span>
+                <span class="proj-arrow">&#8599;</span>
+              </div>
+
+              <div class="proj-detail" id="projDetail">
+                <button class="proj-close" type="button" aria-label="Close project">&times;</button>
+
+                <div class="proj-info" data-info="0">
+                  <h3>Overwatcher</h3>
+                  <p>Abstract: OVERWATCHER is a pre-execution trust verification and execution control framework for AI agents acting for clinicians.
+It decides whether an agent's requested action matches what the clinician actually asked for, and blocks unverified or unsafe tool calls before they reach patient systems.</p>
+                  <div class="proj-stack"><span>Python</span><span>React</span></div>
+                </div>
+
+                <div class="proj-info" data-info="1">
+                  <h3>PredictiveIQ</h3>
+                  <p>Abstract: PredictiveIQ uses machine learning to predict industrial machine failures, monitor machine health, and generate early maintenance alerts to reduce downtime and improve efficiency.</p>
+                  <div class="proj-stack"><span>Python</span><span>Machine Learning</span><span>Data Processing</span><span>FastAPI</span></div>
+                </div>
+
+                <div class="proj-info" data-info="2">
+                  <h3>CineAI</h3>
+                  <p>Abstract: CineAI-AI-Powered Movie Recommendation System.An intelligent movie recommendation platform that combines Collaborative Filtering (ALS), K-Means Clustering, and Generative AI to deliver personalized movie recommendations with human-readable explanations.</p>
+                  <div class="proj-stack"><span>Python</span><span>Machine Learning</span><span>Data Processing</span><span>HTML CSS JS</span></div>
+                </div>
+
+                <div class="proj-info" data-info="3">
+                  <h3>Emage</h3>
+                  <p>Abstract: The Emergency App is a life-saving mobile application designed to provide instant first aid assistance, voice-based emergency guidance, and quick ambulance dispatch. It empowers users during critical moments with AI-driven support using Flutter for UI and Flask for backend processing.</p>
+                  <div class="proj-stack"><span>Python</span><span>Flutter</span><span>Flask</span><span>firebase</span></div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- Connect: rises from below once Projects has faded -->
+        <section class="panel connect-panel" id="connect">
+          <h2 class="connect-heading">Connect With Me</h2>
+
+          <div class="connect-grid">
+            <a class="connect-card" href="https://github.com/Nitish080706" style="--c: #3fb950; --i: 0" aria-label="GitHub">GitHub</a>
+            <a class="connect-card" href="linkedin.com/in/nitish-m-2b75a1316" style="--c: #3b8fe0; --i: 1" aria-label="LinkedIn">LinkedIn</a>
+            <a class="connect-card" href="https://x.com/Nitish_devlop" style="--c: #c9a24a; --i: 2" aria-label="X">X</a>
+            <a class="connect-card" href="https://www.instagram.com/_._nitish_._8" style="--c: #e1306c; --i: 3" aria-label="Instagram">Instagram</a>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
